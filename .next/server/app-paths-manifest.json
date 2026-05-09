@@ -1,0 +1,9 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/en/omraden/page": "app/en/omraden/page.js",
+  "/omraden/[slug]/page": "app/omraden/[slug]/page.js",
+  "/en/omraden/[slug]/page": "app/en/omraden/[slug]/page.js",
+  "/omraden/page": "app/omraden/page.js",
+  "/en/page": "app/en/page.js"
+}

@@ -1,0 +1,176 @@
+.hero {
+  padding: 7rem 2rem 4rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.back {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: var(--gray);
+  margin-bottom: 1.5rem;
+  transition: color 0.2s;
+}
+.back:hover { color: var(--blue); }
+
+.heroBadge {
+  display: inline-flex;
+  background: rgba(27, 79, 228, 0.1);
+  color: var(--blue);
+  border: 1px solid rgba(27, 79, 228, 0.2);
+  padding: 0.4rem 1rem;
+  border-radius: 100px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 1.2rem;
+}
+
+.heroTitle {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+}
+
+.heroSub {
+  font-size: 1.1rem;
+  color: var(--gray);
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+/* ─── GRID ─────────────────────────────────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem 5rem;
+}
+
+.card {
+  border-radius: 20px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+}
+
+.cardEmoji {
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.cardTitle {
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.cardDesc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.85;
+  flex: 1;
+}
+
+.cardLink {
+  font-size: 0.85rem;
+  font-weight: 700;
+  opacity: 0.7;
+  margin-top: 0.5rem;
+}
+
+/* Color variants */
+.cardBlue   { background: #1B4FE4; color: white; }
+.cardTeal   { background: #0D9E75; color: white; }
+.cardYellow { background: #FFD100; color: #0F0F0F; }
+.cardGreen  { background: #2ECC8A; color: white; }
+.cardCoral  { background: #FF5C3A; color: white; }
+.cardPurple { background: #6B4FBB; color: white; }
+
+/* ─── BOTTOM INFO ───────────────────────────────────────── */
+.info {
+  background: var(--gray-light);
+  padding: 5rem 2rem;
+}
+
+.infoInner {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.infoTitle {
+  font-size: 1.8rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.infoText {
+  color: var(--gray);
+  line-height: 1.75;
+  margin-bottom: 2rem;
+}
+
+.infoBtn {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 0.85rem 2rem;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background 0.2s, transform 0.15s;
+}
+.infoBtn:hover {
+  background: var(--blue-light);
+  transform: translateY(-2px);
+}
+
+/* ─── FOOTER ─────────────────────────────────────────────── */
+.footer {
+  background: var(--dark);
+  color: white;
+  padding: 2.5rem 2rem;
+}
+.footerInner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+.footerLogo {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #FFD100;
+}
+.footerText {
+  font-size: 0.82rem;
+  opacity: 0.45;
+  max-width: 440px;
+}
+.footerText a { text-decoration: underline; }
+
+/* ─── RESPONSIVE ─────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 580px) {
+  .grid { grid-template-columns: 1fr; }
+}
