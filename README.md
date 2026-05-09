@@ -47,3 +47,4 @@ src/
 - Koppla in European Youth Portal API för att visa riktiga projekt
 - Lägg till animations med Framer Motion
 - Lägg till Svenska/Engelska språkväxlare
+# omesc1
