@@ -197,6 +197,9 @@ export default function HomeEn() {
             <p className={styles.footerText}>
               Created with the help of AI.
             </p>
+            <p className={styles.footerText}>
+              Hosted in Europe.
+            </p>
             <div className={styles.footerLinks}>
               <a href="https://europa.eu/youth/solidarity_en" target="_blank" rel="noopener noreferrer">Official portal</a>
             </div>

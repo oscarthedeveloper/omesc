@@ -255,6 +255,9 @@ export default function Home() {
             <p className={styles.footerText}>
               Skapad med hjälp av AI.
             </p>
+            <p className={styles.footerText}>
+              Hosted in Europe.
+            </p>
             <div className={styles.footerLinks}>
               <a href="https://europa.eu/youth/solidarity_sv" target="_blank" rel="noopener noreferrer">Officiell portal</a>
             </div>

@@ -1,73 +1,34 @@
 {
   "pages": {
-    "/_not-found/page": [
-      "static/chunks/webpack-d07834171949b490.js",
-      "static/chunks/fd9d1056-be48aeae6e94b8d1.js",
-      "static/chunks/23-d5e653a8c4dc1b69.js",
-      "static/chunks/main-app-7848a39c152c5bc6.js",
-      "static/chunks/app/_not-found/page-846bc14f8cdb3714.js"
+    "/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/page.css",
+      "static/chunks/app/page.js"
     ],
     "/layout": [
-      "static/chunks/webpack-d07834171949b490.js",
-      "static/chunks/fd9d1056-be48aeae6e94b8d1.js",
-      "static/chunks/23-d5e653a8c4dc1b69.js",
-      "static/chunks/main-app-7848a39c152c5bc6.js",
-      "static/css/0d36307909477a8a.css",
-      "static/chunks/app/layout-30c3529692210bd5.js"
-    ],
-    "/page": [
-      "static/chunks/webpack-d07834171949b490.js",
-      "static/chunks/fd9d1056-be48aeae6e94b8d1.js",
-      "static/chunks/23-d5e653a8c4dc1b69.js",
-      "static/chunks/main-app-7848a39c152c5bc6.js",
-      "static/css/d9749fd10f9f238c.css",
-      "static/chunks/279-b5dc19ab1ecaf85c.js",
-      "static/chunks/app/page-389a6d40275d6cfc.js"
-    ],
-    "/en/omraden/page": [
-      "static/chunks/webpack-d07834171949b490.js",
-      "static/chunks/fd9d1056-be48aeae6e94b8d1.js",
-      "static/chunks/23-d5e653a8c4dc1b69.js",
-      "static/chunks/main-app-7848a39c152c5bc6.js",
-      "static/css/d9749fd10f9f238c.css",
-      "static/chunks/279-b5dc19ab1ecaf85c.js",
-      "static/chunks/app/en/omraden/page-cbe65484469ca49e.js"
-    ],
-    "/omraden/[slug]/page": [
-      "static/chunks/webpack-d07834171949b490.js",
-      "static/chunks/fd9d1056-be48aeae6e94b8d1.js",
-      "static/chunks/23-d5e653a8c4dc1b69.js",
-      "static/chunks/main-app-7848a39c152c5bc6.js",
-      "static/css/d9749fd10f9f238c.css",
-      "static/chunks/279-b5dc19ab1ecaf85c.js",
-      "static/chunks/app/omraden/[slug]/page-9f618b85405797ea.js"
-    ],
-    "/en/omraden/[slug]/page": [
-      "static/chunks/webpack-d07834171949b490.js",
-      "static/chunks/fd9d1056-be48aeae6e94b8d1.js",
-      "static/chunks/23-d5e653a8c4dc1b69.js",
-      "static/chunks/main-app-7848a39c152c5bc6.js",
-      "static/css/d9749fd10f9f238c.css",
-      "static/chunks/279-b5dc19ab1ecaf85c.js",
-      "static/chunks/app/en/omraden/[slug]/page-ea4e61fdf918c504.js"
-    ],
-    "/omraden/page": [
-      "static/chunks/webpack-d07834171949b490.js",
-      "static/chunks/fd9d1056-be48aeae6e94b8d1.js",
-      "static/chunks/23-d5e653a8c4dc1b69.js",
-      "static/chunks/main-app-7848a39c152c5bc6.js",
-      "static/css/d9749fd10f9f238c.css",
-      "static/chunks/279-b5dc19ab1ecaf85c.js",
-      "static/chunks/app/omraden/page-8d3f145720c9a1ae.js"
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/layout.css",
+      "static/chunks/app/layout.js"
     ],
     "/en/page": [
-      "static/chunks/webpack-d07834171949b490.js",
-      "static/chunks/fd9d1056-be48aeae6e94b8d1.js",
-      "static/chunks/23-d5e653a8c4dc1b69.js",
-      "static/chunks/main-app-7848a39c152c5bc6.js",
-      "static/css/d9749fd10f9f238c.css",
-      "static/chunks/279-b5dc19ab1ecaf85c.js",
-      "static/chunks/app/en/page-addd6ba832d7a70f.js"
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/en/page.css",
+      "static/chunks/app/en/page.js"
+    ],
+    "/omraden/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/omraden/page.css",
+      "static/chunks/app/omraden/page.js"
+    ],
+    "/en/omraden/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/en/omraden/page.css",
+      "static/chunks/app/en/omraden/page.js"
     ]
   }
 }
