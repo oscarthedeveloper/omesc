@@ -169,19 +169,13 @@ export const t = {
         title: 'Volunteering',
         desc: 'The most common option. You work as a volunteer with an organisation in another European country for 2–12 months. The EU covers accommodation, food, travel and gives you pocket money.',
         perks: ['✓ Accommodation included', '✓ Food included', '✓ Travel covered', '✓ Monthly pocket money'],
-        duration: '2–12 months',
-      },
-      internship: {
-        title: 'Internship & job',
-        desc: 'Apply for a paid internship or an actual employment contract with an organisation working in the public interest. Perfect for building your CV and gaining experience.',
-        perks: ['✓ Salary or stipend', '✓ Professional experience', '✓ Networking', '✓ Professional references'],
-        duration: '2–6 months',
+        duration: 'Up to 12 months',
       },
       project: {
         title: 'Solidarity project',
         desc: 'Have an idea? Create your own project in your local community with at least 5 young people. You don\'t need to have been part of ESC before.',
         perks: ['✓ You set the direction', '✓ EU project grant', '✓ ESC support', '✓ 2–12 month project'],
-        duration: '2–12 months',
+        duration: 'Up to 12 months',
       },
 
       stepsTagline: 'Step by step',

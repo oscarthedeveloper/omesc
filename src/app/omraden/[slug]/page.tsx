@@ -180,7 +180,7 @@ export default function OmradePage({ params }: { params: { slug: string } }) {
         {/* FOOTER */}
         <footer className={styles.footer}>
           <div className={styles.footerInner}>
-            <div className={styles.footerLogo}><span>★</span> ESC Sverige</div>
+            <div className={styles.footerLogo}><span>★</span> OMESC.se</div>
             <p className={styles.footerText}>
               En inofficiell guide till Europeiska Solidaritetskåren. Officiell information på{' '}
               <a href="https://europa.eu/youth/solidarity_sv" target="_blank" rel="noopener noreferrer">

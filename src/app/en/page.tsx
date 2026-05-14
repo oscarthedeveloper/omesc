@@ -94,16 +94,6 @@ export default function HomeEn() {
                 <div className={styles.cardDuration}>{tr.vol.duration}</div>
               </div>
 
-              <div className={`${styles.card} ${styles.cardYellow}`}>
-                <div className={styles.cardIcon}>💼</div>
-                <h3>{tr.internship.title}</h3>
-                <p>{tr.internship.desc}</p>
-                <ul className={styles.cardList}>
-                  {tr.internship.perks.map(p => <li key={p}>{p}</li>)}
-                </ul>
-                <div className={styles.cardDuration}>{tr.internship.duration}</div>
-              </div>
-
               <div className={`${styles.card} ${styles.cardGreen}`}>
                 <div className={styles.cardIcon}>🌱</div>
                 <h3>{tr.project.title}</h3>
@@ -190,7 +180,7 @@ export default function HomeEn() {
         {/* FOOTER */}
         <footer className={styles.footer}>
           <div className={styles.footerInner}>
-            <div className={styles.footerLogo}><span>★</span> ESC</div>
+            <div className={styles.footerLogo}><span>★</span> OMESC.se</div>
             <p className={styles.footerText}>
               An unofficial guide to the European Solidarity Corps.
             </p>

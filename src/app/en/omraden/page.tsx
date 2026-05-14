@@ -55,7 +55,7 @@ export default function OmradenEnPage() {
 
         <footer className={styles.footer}>
           <div className={styles.footerInner}>
-            <div className={styles.footerLogo}><span>★</span> ESC</div>
+            <div className={styles.footerLogo}><span>★</span> OMESC.se</div>
             <p className={styles.footerText}>
               An unofficial guide to the European Solidarity Corps. Official information at{' '}
               <a href="https://europa.eu/youth/solidarity_en" target="_blank" rel="noopener noreferrer">European Youth Portal</a>.

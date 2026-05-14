@@ -26,7 +26,7 @@ export default function Navbar({ lang }: { lang: Lang }) {
   return (
     <nav className={styles.nav}>
       <a href={`${prefix}/`} className={styles.logo}>
-        <span className={styles.logoStar}>★</span> ESC
+        <span className={styles.logoStar}>★</span> OMESC.se
       </a>
       <div className={`${styles.links} ${open ? styles.open : ''}`}>
         <a href={`${prefix}/#vad-ar-esc`}>{tr.whatIsEsc}</a>

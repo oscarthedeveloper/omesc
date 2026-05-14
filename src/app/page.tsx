@@ -95,7 +95,7 @@ export default function Home() {
                 <h3>Frivilligarbete</h3>
                 <p>
                   Det vanligaste alternativet. Du arbetar ideellt hos en organisation i ett annat
-                  europeiskt land i 2–12 månader. EU täcker boende, mat, resor och ger dig fickpengar.
+                  europeiskt land i max 12 månader. EU täcker boende, mat, resor och ger dig fickpengar.
                 </p>
                 <ul className={styles.cardList}>
                   <li>✓ Boende ingår</li>
@@ -103,23 +103,7 @@ export default function Home() {
                   <li>✓ Resor betalas</li>
                   <li>✓ Fickpengar varje månad</li>
                 </ul>
-                <div className={styles.cardDuration}>2–12 månader</div>
-              </div>
-
-              <div className={`${styles.card} ${styles.cardYellow}`}>
-                <div className={styles.cardIcon}>💼</div>
-                <h3>Praktik & jobb</h3>
-                <p>
-                  Sök en betald praktikplats eller ett riktigt anställningskontrakt hos en organisation
-                  som arbetar med samhällsnytta. Perfekt om du vill bygga CV och erfarenhet.
-                </p>
-                <ul className={styles.cardList}>
-                  <li>✓ Lön eller stipendium</li>
-                  <li>✓ Professionell erfarenhet</li>
-                  <li>✓ Nätverksbyggande</li>
-                  <li>✓ Yrkesreferenser</li>
-                </ul>
-                <div className={styles.cardDuration}>2–6 månader</div>
+                <div className={styles.cardDuration}> Upp till 12 månader</div>
               </div>
 
               <div className={`${styles.card} ${styles.cardGreen}`}>
@@ -133,9 +117,8 @@ export default function Home() {
                   <li>✓ Du bestämmer inriktningen</li>
                   <li>✓ Projektbidrag från EU</li>
                   <li>✓ Stöd från ESC</li>
-                  <li>✓ 2–12 månaders projekt</li>
                 </ul>
-                <div className={styles.cardDuration}>2–12 månader</div>
+                <div className={styles.cardDuration}>Upp till 12 månader</div>
               </div>
 
             </div>
@@ -247,7 +230,7 @@ export default function Home() {
         <footer className={styles.footer}>
           <div className={styles.footerInner}>
             <div className={styles.footerLogo}>
-              <span>★</span> ESC
+              <span>★</span> OMESC.se
             </div>
             <p className={styles.footerText}>
               En inofficiell guide till Europeiska Solidaritetskåren.

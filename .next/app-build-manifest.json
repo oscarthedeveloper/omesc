@@ -12,12 +12,6 @@
       "static/css/app/layout.css",
       "static/chunks/app/layout.js"
     ],
-    "/en/page": [
-      "static/chunks/webpack.js",
-      "static/chunks/main-app.js",
-      "static/css/app/en/page.css",
-      "static/chunks/app/en/page.js"
-    ],
     "/omraden/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
@@ -29,6 +23,12 @@
       "static/chunks/main-app.js",
       "static/css/app/en/omraden/page.css",
       "static/chunks/app/en/omraden/page.js"
+    ],
+    "/en/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/en/page.css",
+      "static/chunks/app/en/page.js"
     ]
   }
 }
